@@ -12,7 +12,7 @@ export default defineConfig({
 			enabled: true,
 		},
 		env: {
-			NTFY_TOKEN: bindings.var(pokemon0227),
+			NTFY_TOKEN: bindings.var("pokemon0227"),
 			TOPIC_ROOM: bindings.durableObject({
 				worker: "ntfy-worker",
 				exportName: "TopicRoom",
